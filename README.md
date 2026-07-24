@@ -1,10 +1,5 @@
 # JS-notes-DOM
 
-# Intro to the DOM (Document Object Model)
-
-A practical reference guide covering core DOM selection, event handling, dynamic element creation, styling, and user interaction in JavaScript.
-
----
 
 ## 📚 DOM Concepts & Reference
 
